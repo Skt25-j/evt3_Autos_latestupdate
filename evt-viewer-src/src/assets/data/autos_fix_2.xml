@@ -390,7 +390,7 @@
             <!-- [Autos] Ordine di lettura editoriale (Fasi compositive): le carte,
              trascritte in ordine fisico, unite in un aggregato virtuale <join> nell'ordine
              di lettura (sostituisce @next/@prev). Le <transpose> restano invariate. -->
-        <joinGrp result="div" scope="root">
+        <joinGrp result="div">
             <join target="#Copertina_esterno #Copertina_interno #pd_Quaderno1_1r #pd_Quaderno1_2r #pd_Quaderno1_2v #pd_3r1
                    #pd_Quaderno1_3v #pd_4r1 #pd_Quaderno1_4v #pd_Quaderno1_5r #pd_Quaderno1_5v #pd_Quaderno1_6r
                    #pd_Quaderno1_6v #pd_Quaderno1_7r #pd_Quaderno1_7v #pd_Quaderno1_8r #pd_Quaderno1_8v #pd_Quaderno1_9r
