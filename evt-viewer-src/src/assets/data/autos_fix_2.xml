@@ -893,7 +893,7 @@
                         </p>
                         <p rend="indent"><lb n="6"/>Ma crebbe molto il germoglio di questo cattivo ed esagera<hi rend="soloDiplomatica">-</hi><lb n="7" rend="soloDiplomatica"/>to concetto di me stesso, dal giorno in cui
                             scrissi i primi<lb n="8"/>versi,
-                            <app><lem varSeq="2"><mod change="#fase-A"><subst><del rend="strikethrough">con l’idea di voler fare una poesia</del> <add place="inline">ispirati</add></subst></mod></lem><rdg varSeq="1"><mod change="#fase-A">con l’idea di voler fare una poesia</mod></rdg></app>
+                            <mod change="#fase-A"><subst><del rend="strikethrough">con l’idea di voler fare una poesia</del> <add place="inline">ispirati</add></subst></mod>
 <!-- Versione precedente (mod senza app), conservata:
 <mod change="#fase-A"><subst><del rend="strikethrough">con l’idea di voler fare una poesia</del> <add place="inline">ispirati</add></subst></mod>
 -->
@@ -2097,7 +2097,7 @@
                                 <mod change="#fase-B"><subst><del rend="strikethrough">tre</del>
                                         <add place="above">quasi due</add></subst></mod> anni, dal novembre 1905
                                 <lb n="10"/>al giugno 1907; l
-                                <app><lem varSeq="2"><mod change="#fase-B"><subst><del rend="strikethrough">a feci</del> <add place="above">’incominciai</add></subst></mod></lem><rdg varSeq="1"><mod change="#fase-B">a feci</mod></rdg></app>
+                                <mod change="#fase-B"><subst><del rend="strikethrough">a feci</del> <add place="above">’incominciai</add></subst></mod>
 <!-- Versione precedente (mod senza app), conservata:
 <mod change="#fase-B"><subst><del rend="strikethrough">a feci</del>
                                         <add place="above">’incominciai</add> </subst></mod>
@@ -2119,7 +2119,7 @@
                                      <add place="inline">il primo<lb/></add></subst></del>
                                      <add place="inline">uno</add></subst></del>
                                      <add place="inline">quattro</add></subst>-->atti; 
-                                <app><lem varSeq="2"><mod change="#fase-B"><subst><del rend="strikethrough">col primo ripetuto due v</del><add place="above">con due copie diverse del primo <del rend="strikethrough">e variato</del></add></subst></mod></lem><rdg varSeq="1"><mod change="#fase-B">col primo ripetuto due v</mod></rdg></app>
+                                <app><lem varSeq="3"><mod change="#fase-B"><subst><del rend="strikethrough">col primo ripetuto due v</del><add place="above">con due copie diverse del primo <del rend="strikethrough">e variato</del></add></subst></mod></lem><rdg varSeq="2"><mod change="#fase-B">con due copie diverse del primo e variato</mod></rdg><rdg varSeq="1"><mod change="#fase-B">col primo ripetuto due v</mod></rdg></app>
 <!-- Versione precedente (mod senza app), conservata:
 <mod change="#fase-B">
                                     <subst>
@@ -2318,7 +2318,7 @@
                                 </mod>, ed io ghiotto più che mai mi ricordo d’averlo preso senza
                                 <lb n="14"/>permesso, sicuro che il prefetto un po’ rustico, un po’ tangano
                                 <lb n="15"/>me l’avrebbe negato, e m’avrebbe quel ch’era peggio umiliato dicendo<hi rend="soloDiplomatica">-</hi><lb n="16" rend="soloDiplomatica"/>mi: «Ancora non è roba pe’ tuoi denti». Lo tenni tre giorni e per
-                                <lb n="17"/>buona fortuna il caro mio <persName ref="#Prefetto_Seminario">prefetto</persName> non se n’accorse. Quello studio <mod change="#fase-D"><add place="above">benché</add></mod> ra<hi rend="soloDiplomatica">-</hi><lb n="18" rend="soloDiplomatica"/>pido <mod change="#fase-D"><add place="above">e clandestino</add></mod> bastò a farmi comprendere <app><lem varSeq="2"><mod change="#fase-D"><subst><del rend="strikethrough">il numero delle sillabe</del><add place="above">in che consistesse il verso,<del rend="strikethrough">o contare</del></add></subst></mod></lem><rdg varSeq="1"><mod change="#fase-D">il numero delle sillabe</mod></rdg></app>
+                                <lb n="17"/>buona fortuna il caro mio <persName ref="#Prefetto_Seminario">prefetto</persName> non se n’accorse. Quello studio <mod change="#fase-D"><add place="above">benché</add></mod> ra<hi rend="soloDiplomatica">-</hi><lb n="18" rend="soloDiplomatica"/>pido <mod change="#fase-D"><add place="above">e clandestino</add></mod> bastò a farmi comprendere <app><lem varSeq="3"><mod change="#fase-D"><subst><del rend="strikethrough">il numero delle sillabe</del><add place="above">in che consistesse il verso,<del rend="strikethrough">o contare</del></add></subst></mod></lem><rdg varSeq="2"><mod change="#fase-D">in che consistesse il verso, o contare</mod></rdg><rdg varSeq="1"><mod change="#fase-D">il numero delle sillabe</mod></rdg></app>
 <!-- Versione precedente (mod senza app), conservata:
 <mod change="#fase-D">
                                     <subst><del rend="strikethrough">il numero delle sillabe</del>
@@ -2395,7 +2395,7 @@
                                         <del rend="strikethrough">una tragedia</del>    
                                     </subst> <!-- Non promosso ad app: currenti calamo; la lezione precedente non ha interesse critico autonomo. --> nuov<subst><del rend="overwritten">a</del><add place="superimposed">o</add>   
                                     </subst> <add place="above">e migliore il mio lavoro coll’idea di</add>
-                                    <app><lem varSeq="2"><mod change="#fase-D"><subst><del rend="strikethrough">da dedicarsi</del><add place="inline">finir<subst><del rend="overwritten">si</del><add place="superimposed">lo</add></subst></add></subst></mod></lem><rdg varSeq="1"><mod change="#fase-D">da dedicarsi</mod></rdg></app>
+                                    <app><lem varSeq="3"><mod change="#fase-D"><subst><del rend="strikethrough">da dedicarsi</del><add place="inline">finir<subst><del rend="overwritten">si</del><add place="superimposed">lo</add></subst></add></subst></mod></lem><rdg varSeq="2"><mod change="#fase-D">finirsi</mod></rdg><rdg varSeq="1"><mod change="#fase-D">da dedicarsi</mod></rdg></app>
 <!-- Versione precedente (mod senza app), conservata:
 <subst>
                                         <del rend="strikethrough">da dedicarsi</del>
@@ -2498,12 +2498,12 @@
                         <pb n="21r1" xml:id="Quaderno1_21r" facs="21r.jpg" change="#fase-C"/>
                         <fw rend="soloDiplomatica" place="top_right" type="pageNum"><app><lem varSeq="2"><mod change="#strato-E"><subst><del rend="overwritten">22</del><add place="superimposed">25</add></subst></mod></lem><rdg varSeq="1"><mod change="#fase-C">22</mod></rdg></app></fw>
                         <p rend="indent" change="#fase-C"><lb n="1"/>Un cortigiano amico del profeta e del Re di nome Corrado 
-                                <lb n="2"/>diceva<mod change="#fase-C"><subst>
+                                <lb n="2"/><app><lem varSeq="3"><mod change="#fase-C">diceva<subst>
                                         <del rend="strikethrough" seq="1">al Dario</del>
                                         <del rend="strikethrough" seq="2"><add place="inline">a<del rend="strikethrough">l</del> Dario</add>
                                         </del>
                                         <add place="inline" seq="2">:</add>
-                                    </subst> <!-- Non promosso ad app: currenti calamo; la lezione precedente non ha interesse critico autonomo. --></mod><note n="1" resp="#TAV" type="critical">lezione intermedia "diceva a Dario"</note></p> <!-- Come la rendo qui la lezione intermedia?? -->
+                                    </subst></mod></lem><rdg varSeq="2"><mod change="#fase-C">diceva a Dario</mod></rdg><rdg varSeq="1"><mod change="#fase-C">diceva al Dario</mod></rdg></app><note n="1" resp="#TAV" type="critical">lezione intermedia "diceva a Dario"</note></p>
                         <sp who="#Corrado" change="#fase-C"><lg><lb n="3"/><l n="1" rend="align-center">È facil cosa</l>
                                     <lb n="4"/><l n="2">piegar della plebaglia il fido cuore</l>
                                     <lb n="5"/><l n="3">ma dei potenti è dura cosa.</l></lg></sp>
@@ -2681,7 +2681,7 @@
                                 <lb n="8"/>quali mi fecero avvezzare al sile<del rend="overwritten"><gap unit="char" quantity="3"/></del><add place="superimposed">nzio</add> come alla preghiera;
                                 <lb n="9"/>molte volte il <persName ref="#Prefetto_Seminario">prefetto</persName> ammoniva,<mod change="#fase-D"><del rend="strikethrough">qual per buona fortuna</del></mod>
                                 <lb n="10"/>qualche altro compagno e <mod change="#fase-D"><del rend="strikethrough"><add place="above">tali</add></del></mod> aggiungeva talora una postilla
-                                <lb n="11"/>a un articolo del Regolamento Generale:<app><lem varSeq="2"><mod change="#fase-D"><subst><del rend="strikethrough">ed io arrivava<lb/>in fondo</del><lb n="12"/><add place="inline">ed io il giorno <add place="above">dopo ero punito in quella postilla</add> potevo in coscienza</add></subst></mod></lem><rdg varSeq="1"><mod change="#fase-D">ed io arrivava<lb/>in fondo </mod></rdg></app>
+                                <lb n="11"/>a un articolo del Regolamento Generale:<mod change="#fase-D"><subst><del rend="strikethrough">ed io arrivava<lb/>in fondo</del><lb n="12"/><add place="inline">ed io il giorno <add place="above">dopo ero punito in quella postilla</add> potevo in coscienza</add></subst></mod>
 <!-- Versione precedente (mod senza app), conservata:
 <mod change="#fase-D"><subst><del rend="strikethrough" seq="1">ed io arrivava<lb/>in fondo</del>
                                         <lb n="12"/><add place="inline" seq="1">ed io il giorno <add place="above" seq="2">dopo ero punito in quella postilla</add> potevo in coscienza</add></subst></mod>
@@ -2791,7 +2791,7 @@
                         <p rend="indent" change="#fase-C"><lb n="14"/>Più sotto la mia penna prevaricò in espressioni insignifi<hi rend="soloDiplomatica">-</hi><lb n="15" rend="soloDiplomatica"/>cative e inopportune, forse per reminiscenze dell’Iliade male
                                 <lb n="16"/>appropriate.</p>
                         <sp change="#fase-C"><lg>
-                                <lb n="17"/><app><lem varSeq="2"><mod change="#fase-C"><subst><del rend="strikethrough">D’ira e di lena e di</del><lb n="18"/><add place="inline"><l n="1">D’ira, di lena, di coraggio e forza</l></add></subst></mod></lem><rdg varSeq="1"><mod change="#fase-C">D’ira e di lena e di</mod></rdg></app>
+                                <lb n="17"/><mod change="#fase-C"><subst><del rend="strikethrough">D’ira e di lena e di</del><lb n="18"/><add place="inline"><l n="1">D’ira, di lena, di coraggio e forza</l></add></subst></mod>
 <!-- Versione precedente (mod senza app), conservata:
 <mod change="#fase-C"><subst><del rend="strikethrough">D’ira e di lena e di</del><lb n="18"/><add place="inline"><l n="1">D’ira, di lena, di coraggio e forza</l></add></subst></mod>
 --> <!-- Non sono molto certa della posizione di questo add..-->
@@ -2981,7 +2981,7 @@
                                         <lb n="13"/><add place="inline" seq="2">piuttosto si rompe che piegarsi.</add></subst></mod>
 --></p>
                         <p rend="indent" change="#fase-D"><lb n="14"/>Qualche moralista me l’attribuirà a cattiveria, ma io per questo non
-                                <lb n="15"/><app><lem varSeq="2"><mod change="#fase-D"><subst><del rend="strikethrough">mi sentii cattivo</del><add place="inline"> me ne <subst><del rend="strikethrough">lagno</del> <add place="inline">dolgo</add></subst></add></subst></mod></lem><rdg varSeq="1"><mod change="#fase-D">mi sentii cattivo</mod></rdg></app>
+                                <lb n="15"/><app><lem varSeq="3"><mod change="#fase-D"><subst><del rend="strikethrough">mi sentii cattivo</del><add place="inline"> me ne <subst><del rend="strikethrough">lagno</del> <add place="inline">dolgo</add></subst></add></subst></mod></lem><rdg varSeq="2"><mod change="#fase-D">me ne lagno</mod></rdg><rdg varSeq="1"><mod change="#fase-D">mi sentii cattivo</mod></rdg></app>
 <!-- Versione precedente (mod senza app), conservata:
 <mod change="#fase-D"><subst><del rend="strikethrough" seq="1">mi sentii cattivo</del><add place="inline" seq="1"> me ne <subst><del rend="strikethrough" seq="2">lagno</del> <add place="inline" seq="2">dolgo</add></subst></add></subst></mod>
 -->.</p>
@@ -3512,7 +3512,7 @@ in una <mod change="#fase-F">
                         <p rend="indent" change="#fase-F"><lb n="1"/>pediniera. Delle torpediniere anzi <mod change="#fase-F"><subst><del rend="strikethrough">fu amatissimo</del> <add place="above">era esageratamente entusiasta</add></subst></mod>
 <!-- Non promosso ad app: currenti calamo / lezione precedente senza interesse critico autonomo. -->, e di esse<mod change="#fase-F"><del rend="strikethrough">re</del></mod> più
                                 <lb n="2"/>volte <mod change="#fase-F"><subst><del rend="strikethrough">ci</del> <add place="inline">e</add></subst></mod> a lungo ci parlò, con la convinzione di <mod change="#fase-F"><del rend="strikethrough">non</del> <subst><del rend="overwritten">raccontarne</del><add place="superimposed">parlarne</add></subst></mod>
-                                <lb n="3"/>per la 1<hi rend="apice">a</hi> volta (<app><lem varSeq="2"><mod change="#fase-F"><subst><del rend="strikethrough">anche buona</del> <add place="above"><del rend="strikethrough">per la sua</del> tenace</add></subst></mod></lem><rdg varSeq="1"><mod change="#fase-F">anche buona</mod></rdg></app>
+                                <lb n="3"/>per la 1<hi rend="apice">a</hi> volta (<app><lem varSeq="3"><mod change="#fase-F"><subst><del rend="strikethrough">anche buona</del> <add place="above"><del rend="strikethrough">per la sua</del> tenace</add></subst></mod></lem><rdg varSeq="2"><mod change="#fase-F">per la sua tenace</mod></rdg><rdg varSeq="1"><mod change="#fase-F">anche buona</mod></rdg></app>
 <!-- Versione precedente (mod senza app), conservata:
 <mod change="#fase-F"><subst><del rend="strikethrough" seq="1">anche buona</del> <add place="above" seq="1"><del rend="strikethrough" seq="2">per la sua</del> tenace</add></subst></mod>
 --> memoria!) e <mod change="#fase-F"><add place="above">con l'intenzione di</add> mostra<subst><del rend="overwritten">ndoci</del><add place="superimposed">rci</add></subst> <subst><del rend="strikethrough">uno di quei</del><add place="above">i bei</add></subst></mod> frutti
@@ -3562,7 +3562,7 @@ in una <mod change="#fase-F">
                                 <lb n="4"/>quali ultime era dottissimo. Sapea profondamente il latino,
                                 <lb n="5"/>ed io v’imparai molto; ne l’italiano non era tanto moder<hi rend="soloDiplomatica">-</hi><lb n="6" rend="soloDiplomatica"/>nista, però mostrava di aver del gusto. Nel metodo pedago<hi rend="soloDiplomatica">-</hi><lb n="7" rend="soloDiplomatica"/>gico era severo, spesso tollerante; amava molto gli scola<hi rend="soloDiplomatica">-</hi><lb n="8" rend="soloDiplomatica"/>ri diligenti a godeva <mod change="#fase-G"><del rend="strikethrough">quando s'accorgeva</del></mod> a un compito
                                 <lb n="9"/>ben fatto; nei punti di merito era spesso trascurato
-                                <lb n="10"/>e qualche volta ingiusto. <app><lem varSeq="2"><mod change="#fase-G"><subst><del rend="strikethrough">Di essere</del> <add place="inline">Era <subst><del rend="strikethrough">esperto</del> <add place="above">versato</add></subst></add></subst></mod></lem><rdg varSeq="1"><mod change="#fase-G">Di essere</mod></rdg></app>
+                                <lb n="10"/>e qualche volta ingiusto. <app><lem varSeq="3"><mod change="#fase-G"><subst><del rend="strikethrough">Di essere</del> <add place="inline">Era <subst><del rend="strikethrough">esperto</del> <add place="above">versato</add></subst></add></subst></mod></lem><rdg varSeq="2"><mod change="#fase-G">Era esperto</mod></rdg><rdg varSeq="1"><mod change="#fase-G">Di essere</mod></rdg></app>
 <!-- Versione precedente (mod senza app), conservata:
 <mod change="#fase-G"><subst><del seq="1" rend="strikethrough">Di essere</del> <add place="inline">Era <subst><del rend="strikethrough" seq="2">esperto</del> <add place="above" seq="2">versato</add></subst></add></subst></mod>
 --> ne la mu<hi rend="soloDiplomatica">-</hi><lb n="11" rend="soloDiplomatica"/>sica e aveva una voce <mod change="#fase-G"><add place="above">d’</add></mod>angelo.</p>
