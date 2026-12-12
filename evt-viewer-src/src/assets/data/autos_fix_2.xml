@@ -655,8 +655,7 @@
                                 <lb n="5"/>quasi eguale a quello d’oggi.</p>
                         <p rend="indent" change="#strato-M"><lb n="6"/><mod change="#strato-M">Qua<subst><del rend="overwritten">nt'</del><add place="superimposed">le</add>
                                     </subst>
-                                </mod> insegnamento
-                                <lb n="7"/>e quale merito me ne viene!
+                                </mod> insegnamento<lb n="7"/>e quale merito me ne viene!
                                 <lb n="8"/>S’io mi fossi corretto dai vizî
                                 <lb n="9"/>d’allora, oggi sarei forse più
                                 <lb n="10"/>fortunato. Forse?!.
@@ -715,7 +714,7 @@
                                  Con substjoin, però, la correzione si visualizza solo nello fase-C e si perde la diacronia dell'intervento.
                             --><choice resp="#TAV"><sic>comincierò</sic><corr resp="#TAV">comincerò</corr></choice>
                             <mod change="#fase-A"><add place="above">tuttavia</add></mod>
-                            ad esaminare e ad esporre i fatti <lb n="6"/> e i sentimenti 
+                            ad esaminare e ad esporre i fatti <lb n="6"/>e i sentimenti
                             <app>
                                 <lem varSeq="2">
                                     <mod change="#fase-B">
