@@ -861,7 +861,7 @@
                             </mod> di non<lb n="15"/>voler essere scoperto da’ maggiori di questo
                             <mod change="#fase-A"><add place="above">mio</add></mod> orgoglio, e, pur<lb n="16"/>conoscendolo dentro me stesso lo negava in famiglia e a’ maestri in<lb n="17"/>modo pertinace,
                             tal ché l’intensità di esso invece di 
-                            <mod change="#fase-A"><subst><add place="above">scender</add> <del rend="strikethrough">calare</del></subst></mod><note n="1" type="critical">Calare viene nuovamente cassato con il lapis - E</note>
+                            <mod change="#fase-A"><subst><add place="above">scender</add> <del rend="strikethrough">calare</del></subst></mod><note n="1" type="critical" resp="#TAV">Calare viene nuovamente cassato con il lapis - E</note>
                             <lb n="18"/>si faceva sempre maggiore.
                         </p>
                         <p rend="indent"><lb n="19"/>Questo fu il mio vizio dominante in quell’età e non me ne potei
@@ -980,8 +980,8 @@
                             mi prese <mod change="#fase-A">
                                 <subst><add place="inline">tale</add>
                                     <del><gap quantity="3" unit="char"/></del></subst></mod>
-                            <note resp="editor" n="1" type="critical">di incerta interpretazione</note>
-                            paura che <mod change="#fase-A"><subst><add place="above"> tremai <lb n="15"/> continuamente fino all'alba</add> <del rend="strikethrough">mi <lb n="15"/> lasciò un'impressione</del></subst> <!-- Non promosso ad app: currenti calamo; la lezione precedente non ha interesse critico autonomo. --></mod>. <note resp="editor" n="2" type="critical">La parola "alba", pur facendo parte dela variante, è scritta in riga</note>
+                            <note resp="#TAV" n="1" type="critical">di incerta interpretazione</note>
+                            paura che <mod change="#fase-A"><subst><add place="above"> tremai <lb n="15"/> continuamente fino all'alba</add> <del rend="strikethrough">mi <lb n="15"/> lasciò un'impressione</del></subst> <!-- Non promosso ad app: currenti calamo; la lezione precedente non ha interesse critico autonomo. --></mod>. <note resp="#TAV" n="2" type="critical">La parola "alba", pur facendo parte dela variante, è scritta in riga</note>
                             Quella luce
                             <mod change="#fase-A">
                                 <del rend="strikethrough" seq="2"><subst seq="1">
@@ -1214,7 +1214,7 @@
                              </mod> <note type="critical" n="1" resp="#TAV">La prima «a» non viene, in realtà, cassata da Tuscano, ma è da considerarsi tale.</note> e a non potere imparare; lui a ripetermi
                             <lb n="15"/>tutti i casi per filo e per segno, io a ripeterli errati, 
                             <mod change="#fase-B"><add place="above">lui, a portarmi per modello <subst><del rend="strikethrough">l'altro</del><add place="inline"> il compagno</add></subst>,
-                                    io a dire che facea meglio di lui.</add></mod> <note resp="ST" n="2" type="critical">L’articolo «l’», che concorda con il primitivo «altro» non è cassato da Tuscano, ma è da intendersi tale. </note>  Il gioco durò
+                                    io a dire che facea meglio di lui.</add></mod> <note resp="#TAV" n="2" type="critical">L’articolo «l’», che concorda con il primitivo «altro» non è cassato da Tuscano, ma è da intendersi tale. </note>  Il gioco durò
                             <lb n="16"/>poco che il <persName ref="#maestro_Buoni">maestro</persName> annoiato <mod change="#fase-A"><add place="above">severamente mi sgridò </add></mod>
                             mi fece alzare ed era per licenziarmi,
                             <lb n="17"/><mod change="#fase-A"><add place="above">con una sfilza di “asino; ciuco; somaro; scapato; duro”</add></mod>, quando io, in un atto d’ira
@@ -1638,7 +1638,7 @@
                          <mod change="#fase-B">
                          <add place="above">giunsi all’ora di scuola senza aver fatto <choice>
                          <sic/> 
-                         <corr resp="#ST">
+                         <corr resp="#TAV">
                          <supplied reason="omitted">i</supplied>
                          </corr>
                          </choice> compiti,</add></mod> imparai la lezione per le scale 
@@ -1681,11 +1681,11 @@
                          <lb n="18"/>col capo a posto e adatto per le cerimonie della Chiesa.
                          <lb n="19"/>Tal che 
                          <choice><sic>il <persName ref="#Prefetto_Seminario">prefetto</persName> e il <persName ref="#Rettore_Seminario">Rettore</persName></sic>
-                         <corr resp="#ST">il <persName ref="#Prefetto_Seminario">prefetto</persName>, il <persName ref="#Rettore_Seminario">Rettore</persName> e </corr></choice>
+                         <corr resp="#TAV">il <persName ref="#Prefetto_Seminario">prefetto</persName>, il <persName ref="#Rettore_Seminario">Rettore</persName> e </corr></choice>
                          <mod change="#fase-B"><add place="above">il maestro</add></mod> vedendo ch’io non mi correggeva
                          <lb n="20"/>o che crescendo mi <choice>
                          <sic/> 
-                         <corr resp="#ST">
+                         <corr resp="#TAV">
                          <supplied reason="omitted">non</supplied>
                          </corr>
                          </choice> scresceva la scapataggine, non potevano</mod> 
@@ -1811,7 +1811,7 @@
                                      </app> è sbagliata perchè è lo stesso strato; basta subst
                                      
                                      Provare a fare con sic e corr
-                                     <choice resp="UT"><sic><subst seq="1"><del rend="strikethrough">f</del>
+                                     <choice resp="#TAV"><sic><subst seq="1"><del rend="strikethrough">f</del>
                                      <add place="inline">credetti</add><add place="above">2</add> 
                                      </subst>ingenuamente <add place="above">1</add></sic>
                                      <corr>ingenuamente credetti</corr>   
@@ -1831,7 +1831,7 @@
                                      <seg xml:id="seg_credetti"><subst seq="1"><del rend="strikethrough">f</del><add place="inline">credetti</add></subst></seg><metamark function="transposition" place="above"><hi rend="apice">2</hi></metamark> <seg xml:id="seg_ingenuamente">ingenuamente</seg><metamark function="transposition" place="above"><hi rend="apice">1</hi></metamark>
                                 -->
                                 
-                                <note n="1" resp="ST" type="critical">
+                                <note n="1" resp="#TAV" type="critical">
                                     L’autore stabilisce l’ordine definitivo delle parole inserendo apici numerici in interlinea superiore.   
                                 </note>
                                 <lb n="18"/>perseguitato; mi parve tutta <mod change="#fase-B">
@@ -1859,7 +1859,7 @@
                                     </mod> anche e 
                                     <mod change="#fase-B"><subst><del rend="strikethrough">for</del>
                                             <add place="inline">pertinace</add></subst></mod>; il
-                                    <lb n="3"/>sentimento l’avevo anche allora e orgoglioso.</metamark><note n="1" type="critical" resp="ST">Il passo viene circondato con la matita blu, nello strato-M</note>
+                                    <lb n="3"/>sentimento l’avevo anche allora e orgoglioso.</metamark><note n="1" type="critical" resp="#TAV">Il passo viene circondato con la matita blu, nello strato-M</note>
                                 <lb n="4"/>Cominciai a far <mod change="#fase-B">
                                     <add place="above">il</add></mod> cattivo per dispetto. I miei compa<hi rend="soloDiplomatica">-</hi><lb n="5" rend="soloDiplomatica"/>gni che parevano tutti santarelli mi lasciarono
                                 <lb n="6"/>sol<mod change="#fase-B"><subst><del rend="overwritten">l</del><add place="superimposed">o</add></subst></mod> alla battaglia, anzi mi sembrarono nemici,
@@ -1916,7 +1916,7 @@
                         <fw rend="soloDiplomatica" place="top_right" type="pageNum"><mod change="#fase-C"><add>16</add></mod></fw>
                         <p rend="indent" change="#fase-B"><lb n="1"/>più buoni e assennati, 
                                 <mod change="#fase-B"><subst><del rend="strikethrough">mi fomentò</del>
-                                        <add place="inline">mi fomentò </add></subst> <!-- Non promosso ad app: dittografia, currenti calamo; la lezione precedente non ha interesse critico autonomo. --></mod> <note n="1" resp="ST" type="critical">Lezione rispristinata</note>l’invi<hi rend="soloDiplomatica">-</hi><lb n="2" rend="soloDiplomatica"/>dia e l’ira contro taluno di questi, che venne così per
+                                        <add place="inline">mi fomentò </add></subst> <!-- Non promosso ad app: dittografia, currenti calamo; la lezione precedente non ha interesse critico autonomo. --></mod> <note n="1" resp="#TAV" type="critical">Lezione rispristinata</note>l’invi<hi rend="soloDiplomatica">-</hi><lb n="2" rend="soloDiplomatica"/>dia e l’ira contro taluno di questi, che venne così per
                                 <lb n="3"/>rimbalzo a <mod change="#fase-B">
                                     <del rend="strikethrough">ve</del></mod> non veder di buon occhio né me, né quello
                                 <lb n="4"/>che sapevo fare. Spesso piansi, <mod change="#fase-B"><add place="above">spesso</add></mod> disperai, spesso sospi<hi rend="soloDiplomatica">-</hi><lb n="5" rend="soloDiplomatica"/>rai le carezze della <persName ref="#Anna_Riedi">mamma</persName>, spesso mi pentii d’aver
@@ -1930,7 +1930,7 @@
                                         <add place="above">la mia</add></subst></mod>
                                 <lb n="9"/>cella angusta e squallida) passai il primo anno scolastico,
                                 <lb n="10"/>imparando da me molto italiano e 
-                                <mod change="#fase-B"><add place="above">da’ maestri</add></mod><note n="2" resp="ST">Lezione cerchiata con il lapis - E</note>
+                                <mod change="#fase-B"><add place="above">da’ maestri</add></mod><note n="2" resp="#TAV">Lezione cerchiata con il lapis - E</note>
                                 <hi rend="underline" change="#strato-E">poco</hi> latino; con poca
                                 <lb n="11"/>voglia e tempo di attendere a uno studio regolare.
                                 <lb n="12"/>Però trovai un rifugio ne’ miei dolori d<mod change="#fase-B"><subst><del rend="overwritten">i</del><add place="superimposed">a</add></subst></mod> fanciullo.
@@ -3303,7 +3303,7 @@ Quell’Ottobre mi capitò e mi piacque immensa<mod change="#fase-D"><add place=
                         <pb n="7r2" facs="7r2.jpg" change="#fase-C"/>
                         <fw rend="soloDiplomatica" place="top_right" type="pageNum"><app><lem varSeq="2"><mod change="#strato-E"><add place="inline">49</add> <del rend="strikethrough">34</del> </mod></lem><rdg varSeq="1"><mod change="#fase-C">34</mod></rdg></app></fw>
                         <sp change="#fase-C"><lg>
-                                    <lb n="1"/><l n="2">fra voi fu sempre com’<hi rend="underline" change="#strato-E"> <choice resp="ST"><corr>agnel</corr><sic>agnol</sic></choice> tra i lupi.</hi> <!-- Formalmente manca, sia qui che dopo, l'# per far puntare il change; tuttavia, in questo modo, nella visualizzazione changes vedo correttamente soltanto la sottolineatura grigia, come dovrebbe essere, e non tutta la parola. Ci si potrebbe interrogare se questa non sia una possibilità da sfruttare, anche se non corretta a livello formale, ma che possa giocare a nostro favore per la visualizzazione-->
+                                    <lb n="1"/><l n="2">fra voi fu sempre com’<hi rend="underline" change="#strato-E"> <choice resp="#TAV"><corr>agnel</corr><sic>agnol</sic></choice> tra i lupi.</hi> <!-- Formalmente manca, sia qui che dopo, l'# per far puntare il change; tuttavia, in questo modo, nella visualizzazione changes vedo correttamente soltanto la sottolineatura grigia, come dovrebbe essere, e non tutta la parola. Ci si potrebbe interrogare se questa non sia una possibilità da sfruttare, anche se non corretta a livello formale, ma che possa giocare a nostro favore per la visualizzazione-->
                                     </l> 
                                     <lb n="2"/><l n="3">Or le medesme belve acerbo scempio</l>
                                     <lb n="3"/><l n="4">faran di voi.</l>
@@ -3805,18 +3805,18 @@ in una <mod change="#fase-F">
                                     <rdg varSeq="1"><mod change="#fase-H">al misticismo più alto, dalla cupa tristezza <mod change="#fase-H"><subst><del rend="strikethrough">di</del> <add place="inline">dell’</add></subst></mod>ateo all'<gap unit="char" quantity="3"/>più pura d’un santo.</mod></rdg>
                                 </app>
                                 <!-- <app><lem varSeq="2"><mod change="#strato-I"><hi rend="underline">misticismo più alto,
-                                     <lb/>dalla <mod change="#fase-H"><add place="above">cupa</add></mod> tristezza dell’ateo all<choice resp="#ST"><sic>'</sic><corr>a</corr></choice> <mod change="#strato-P"><del rend="strikethrough"><gap unit="char" quantity="3"/></del><add place="above">gioia</add></mod>
+                                     <lb/>dalla <mod change="#fase-H"><add place="above">cupa</add></mod> tristezza dell’ateo all<choice resp="#TAV"><sic>'</sic><corr>a</corr></choice> <mod change="#strato-P"><del rend="strikethrough"><gap unit="char" quantity="3"/></del><add place="above">gioia</add></mod>
                                      più pura d’un santo.</hi></mod></lem>
-                                     <rdg varSeq="1"><mod change="#fase-H">al misticismo più alto, dalla cupa tristezza dell’ateo all<choice resp="#ST"><sic>'</sic><corr>a</corr></choice><mod change="#strato-P"><subst><del rend="strikethrough"><gap unit="char" quantity="3"/></del><add place="above">gioia</add></subst></mod> più pura d’un santo.</mod></rdg>
+                                     <rdg varSeq="1"><mod change="#fase-H">al misticismo più alto, dalla cupa tristezza dell’ateo all<choice resp="#TAV"><sic>'</sic><corr>a</corr></choice><mod change="#strato-P"><subst><del rend="strikethrough"><gap unit="char" quantity="3"/></del><add place="above">gioia</add></subst></mod> più pura d’un santo.</mod></rdg>
                                      <rdg varSeq="1"><mod change="#fase-H">al misticismo più alto, dalla cupa tristezza dell’ateo all'<gap unit="char" quantity="3"/></mod>più pura d’un santo.</mod></rdg>
                                      </app> 
                                      oppure?
                                      <app><lem varSeq="2"><mod change="#strato-I"><hi rend="underline">misticismo più alto,
-                                     <lb/>dalla <mod change="#fase-H"><add place="above">cupa</add></mod> tristezza dell’ateo all<choice resp="#ST"><sic>'</sic><corr>a</corr></choice> <app><lem><mod change="#strato-P"><subst><del rend="strikethrough"><gap unit="char" quantity="3"/></del><add place="above">gioia</add></subst></mod></lem>
+                                     <lb/>dalla <mod change="#fase-H"><add place="above">cupa</add></mod> tristezza dell’ateo all<choice resp="#TAV"><sic>'</sic><corr>a</corr></choice> <app><lem><mod change="#strato-P"><subst><del rend="strikethrough"><gap unit="char" quantity="3"/></del><add place="above">gioia</add></subst></mod></lem>
                                      <rdg varSeq="1"><mod change="#fase-H"><gap unit="char" quantity="3"/></mod></rdg>    
                                      </app> più pura d’un santo.</hi></mod></lem>
                                      <rdg varSeq="1"><mod change="#fase-H">misticismo più alto,
-                                     <lb/>dalla <mod change="#fase-H"><add place="above">cupa</add></mod> tristezza dell’ateo all<choice resp="#ST"><sic>'</sic><corr>a</corr></choice> <app><lem><mod change="#strato-P"><subst><del rend="strikethrough"><gap unit="char" quantity="3"/></del><add place="above">gioia</add></subst></mod></lem>
+                                     <lb/>dalla <mod change="#fase-H"><add place="above">cupa</add></mod> tristezza dell’ateo all<choice resp="#TAV"><sic>'</sic><corr>a</corr></choice> <app><lem><mod change="#strato-P"><subst><del rend="strikethrough"><gap unit="char" quantity="3"/></del><add place="above">gioia</add></subst></mod></lem>
                                      <rdg varSeq="1"><mod change="#fase-H"><gap unit="char" quantity="3"/></mod></rdg>    
                                      </app> più pura d’un santo.</mod></rdg>    
                                      </app>-->    
