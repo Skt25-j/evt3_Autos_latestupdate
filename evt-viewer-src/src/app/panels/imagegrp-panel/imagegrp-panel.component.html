@@ -39,6 +39,7 @@
             *ngIf="viewerData"
 
             [viewerData]="viewerData"
+            [ignorePageMatching]="true"
             [options]="{showNavigationControl: true}"
             [page]="pageNumber$ | async"
             [pageElement]="currentPage$ | async"

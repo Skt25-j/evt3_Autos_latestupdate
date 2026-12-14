@@ -10,6 +10,7 @@ import {
   NamedEntityOccurrence,
   OriginalEncodingNodeType,
   Page,
+  ViewerDataType,
   Witness,
   XMLImagesValues,
   ZoneHotSpot,
@@ -397,6 +398,26 @@ export class EVTModelService {
       if (!imagesSource) throw new Error("Image source is required");
 
       return ViewSourceFactory.create(imagesSource).getDataType(surfaces);
+    }),
+  );
+
+  // [Autos] Vista "Image only": come imageViewer$, ma gli URL sono le facciate DOPPIE
+  // (cartella double/, da <facsimile rend="double">). imageDouble$ calcolava già gli
+  // URL giusti ma restituiva un oggetto senza `source`, che OSD non sa usare (OSD fa
+  // v.source.getSource(v)): per questo "Image only" ricadeva sulle singole. Qui li
+  // riavvolgo in un ViewerDataType vero (stesso EditionSource della vista singola),
+  // così OSD mostra le doppie.
+  public readonly imageDoubleViewer$: Observable<ViewerDataType> = combineLatest([
+    this.imageDouble$,
+    this.currentEdition$,
+  ]).pipe(
+    map(([imageDouble, edition]) => {
+      const imagesSource = edition.editionSource.imagesSource;
+      if (!imagesSource) { throw new Error('Image source is required'); }
+      const source = ViewSourceFactory.create(imagesSource);
+      const xmlImages = imageDouble?.value?.xmlImages ?? [];
+
+      return { source, value: { xmlImages } };
     }),
   );
 

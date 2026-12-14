@@ -80,6 +80,11 @@ export class OsdComponent implements AfterViewInit, OnDestroy {
   }
 
   @Input() pageElement: Page;
+
+  // [Autos] Vista a facciate doppie: i tile source (double/) non corrispondono alle
+  // pagine singole di pages$. Con questo flag OSD li usa così come sono, senza filtrarli
+  // né ricadere sulle immagini singole.
+  @Input() ignorePageMatching = false;
   // tslint:disable-next-line: variable-name
   private _options;
   @Input() set options(v) { // TODO: add interface to better type this object
@@ -200,11 +205,13 @@ export class OsdComponent implements AfterViewInit, OnDestroy {
         const orderMap = new Map<string, number>();
         sortedUrls.forEach((url, index) => orderMap.set(url, index));
 
-        const sortedTileSources = [...tileSources]
-          .filter(x => orderMap.has(x.url))
-          .sort((a, b) =>
-            (orderMap.get(a.url) ?? 0) - (orderMap.get(b.url) ?? 0)
-          );
+        const sortedTileSources = this.ignorePageMatching
+          ? [...tileSources]
+          : [...tileSources]
+            .filter(x => orderMap.has(x.url))
+            .sort((a, b) =>
+              (orderMap.get(a.url) ?? 0) - (orderMap.get(b.url) ?? 0)
+            );
 
         // destroy previous viewer
         if (this.viewer) {
@@ -212,7 +219,7 @@ export class OsdComponent implements AfterViewInit, OnDestroy {
           this.viewer = undefined;
         }
 
-        const tiles = sortedTileSources.length === 0
+        const tiles = (sortedTileSources.length === 0 && !this.ignorePageMatching)
           ? pages.map(p => ({
             type: 'image',
             url: p.facsUrl,

@@ -28,7 +28,7 @@ export class ImageOnlyComponent {
     },
   };
   public imagePanelItem: GridsterItem = { cols: 1, rows: 1, y: 0, x: 0 };
-  public imageViewer$ = this.evtModelService.imageDouble$;
+  public imageViewer$ = this.evtModelService.imageDoubleViewer$;
   public currentPageID$ = this.evtModelService.imageDoublePages$.pipe(
     map((surfacesGrpPages) => {
         if (surfacesGrpPages && surfacesGrpPages.length > 0){
