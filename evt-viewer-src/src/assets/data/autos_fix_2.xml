@@ -3974,7 +3974,7 @@ in una <mod change="#fase-F">
                                 <lem varSeq="3"><mod change="#fase-G">
                                         <subst> <del rend="strikethrough"><lb n="9"/> Questo
                                                 stato terribile che io solea tenere represso <lb n="10"/>  e nascosto
-                                                <subst><del rend="strikethrough">mi rendeva scontro <gap unit="char" quantity="3"/>coi compagni <lb n="11"/>spesso</del> <add place="inline">rompeva dal profondo del mio animo risposte ardi<hi rend="soloDiplomatica">-</hi><lb n="12" rend="soloDiplomatica"/>te al prefetto</add></subst></del> <add place="inline">Quest’orribile stato interno </add>
+                                                <lb n="11"/>rompeva dal profondo del mio animo risposte ardi<hi rend="soloDiplomatica">-</hi><lb n="12" rend="soloDiplomatica"/>te al prefetto</del> <add place="inline">Quest’orribile stato interno </add>
                                         
                                         </subst>
                                 </mod>
