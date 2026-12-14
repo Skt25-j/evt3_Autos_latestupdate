@@ -21,7 +21,19 @@
          <evt-lacuna *ngIf="lacunaEnd" [data]="lacunaEnd"></evt-lacuna>
       </ng-container>
       <ng-container *ngIf="!isInWitnessPanel">
-         <evt-reading class="app-entry-lem" *ngIf="data?.lemma" [data]="data.lemma"
+         <!-- [Autos] In diplomatica-interpretativa mostriamo TUTTI gli stati genetici
+              dell'app (orderedReadings, ordinati per @varSeq) inline, separati da " > ",
+              cosi' si vedono tutte le cassature e non solo l'ultima (il lemma). Negli
+              altri livelli (critical) resta il solo lemma. -->
+         <ng-container *ngIf="editionLevel === 'diplomatic'">
+            <ng-container *ngFor="let rdg of data?.orderedReadings; let i = index">
+               <span class="readingSeparator" *ngIf="i > 0"> &gt; </span>
+               <evt-reading class="app-entry-rdg" [data]="rdg"
+                  [evtHighlight]="highlightData$ | async" [editionLevel]='editionLevel' [withDeletions]="withDeletions"
+                  [selectedLayer]="selectedLayer" (click)="toggleAppEntryBox($event);"></evt-reading>
+            </ng-container>
+         </ng-container>
+         <evt-reading class="app-entry-lem" *ngIf="data?.lemma && editionLevel !== 'diplomatic'" [data]="data.lemma"
             [evtHighlight]="highlightData$ | async" [editionLevel]='editionLevel' [withDeletions]="withDeletions"
             [selectedLayer]="selectedLayer" (click)="toggleAppEntryBox($event);"></evt-reading>
       </ng-container>
