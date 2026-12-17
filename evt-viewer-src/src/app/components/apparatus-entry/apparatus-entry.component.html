@@ -22,13 +22,14 @@
       </ng-container>
       <ng-container *ngIf="!isInWitnessPanel">
          <!-- [Autos] In diplomatica-interpretativa mostriamo TUTTI gli stati genetici
-              dell'app (orderedReadings, ordinati per @varSeq) inline, separati da " > ",
-              cosi' si vedono tutte le cassature e non solo l'ultima (il lemma). Negli
-              altri livelli (critical) resta il solo lemma. -->
+              dell'app (orderedReadings, ordinati per @varSeq) inline. Resa sobria,
+              distinta dalla changesView: freccia tradizionale "→" ("corretto in") e
+              stati precedenti attenuati, cosi' la lezione finale risalta. Negli altri
+              livelli (critical) resta il solo lemma. -->
          <ng-container *ngIf="editionLevel === 'diplomatic'">
-            <ng-container *ngFor="let rdg of data?.orderedReadings; let i = index">
-               <span class="readingSeparator" *ngIf="i > 0"> &gt; </span>
-               <evt-reading class="app-entry-rdg" [data]="rdg"
+            <ng-container *ngFor="let rdg of data?.orderedReadings; let i = index; let last = last">
+               <span class="app-genetic-arrow" *ngIf="i > 0">→</span>
+               <evt-reading class="app-entry-rdg" [ngClass]="{'app-genetic-prev': !last}" [data]="rdg"
                   [evtHighlight]="highlightData$ | async" [editionLevel]='editionLevel' [withDeletions]="withDeletions"
                   [selectedLayer]="selectedLayer" (click)="toggleAppEntryBox($event);"></evt-reading>
             </ng-container>

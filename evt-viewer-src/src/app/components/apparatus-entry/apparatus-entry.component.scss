@@ -22,3 +22,16 @@
         }
     }
 }
+
+/* [Autos] Sequenza genetica in diplomatica: freccia sobria "corretto in" e stati
+   precedenti attenuati, per distinguere la vista dalla changesView. */
+.app-genetic-arrow {
+    margin: 0 0.2em;
+    color: #9a9a9a;
+    font-size: 0.8em;
+    vertical-align: baseline;
+    user-select: none;
+}
+.app-entry-rdg.app-genetic-prev {
+    opacity: 0.85;
+}
