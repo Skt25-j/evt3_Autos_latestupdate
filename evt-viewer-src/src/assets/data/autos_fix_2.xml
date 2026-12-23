@@ -391,7 +391,7 @@
              trascritte in ordine fisico, unite in un aggregato virtuale <join> nell'ordine
              di lettura (sostituisce @next/@prev). Le <transpose> restano invariate. -->
         <joinGrp result="div">
-            <join target="#Copertina_esterno #Copertina_interno #pd_Quaderno1_1r #pd_Quaderno1_2r #pd_Quaderno1_2v #pd_3r1
+            <join target="#Copertina_esterno #pd_Quaderno1_1r #pd_Quaderno1_2r #pd_Quaderno1_2v #pd_3r1
                    #pd_Quaderno1_3v #pd_4r1 #pd_Quaderno1_4v #pd_Quaderno1_5r #pd_Quaderno1_5v #pd_Quaderno1_6r
                    #pd_Quaderno1_6v #pd_Quaderno1_7r #pd_Quaderno1_7v #pd_Quaderno1_8r #pd_Quaderno1_8v #pd_Quaderno1_9r
                    #pd_Quaderno1_9v #pd_Quaderno1_10r #pd_Quaderno1_10v #pd_Quaderno1_11r #pd_Quaderno1_11v #Quaderno1_12r
@@ -572,6 +572,7 @@
                                     <mod change="#fase-A">Autopsicologia</mod>
                                 </rdg>
                             </app> <!-- La scelta di app è in questo caso coerente: si tratta di una variante paradigmatica; ciò che resta sacrificato è la visione in diplomatica-interpretativa-->
+                            <!-- Esergo d'autore scritto sull'interno di copertina (strato-M): nella vista critica compare come nota d'autore agganciata al titolo; sulla carta e' reso da #esergo_testo (soloDiplomatica). --><note xml:id="esergo_nota" resp="#TUS" rend="soloCritica" change="#strato-M" corresp="#esergo_testo"><p>Queste pagine ingenue contengono profonde verità. Dopo quasi vent’anni, rileggendole, riconosco me stesso d’allora, quasi eguale a quello d’oggi.</p><p><mod change="#strato-M">Qua<subst><del rend="overwritten">nt'</del><add place="superimposed">le</add></subst></mod> insegnamento e quale merito me ne viene! S’io mi fossi corretto dai vizî d’allora, oggi sarei forse più fortunato. Forse?!.</p><p><persName ref="#TUS">Tuscano</persName> <name ref="#Tentato_suicidio" type="event">1921</name></p></note>
                             <lb/>
                          <note n="1" resp="#TAV" type="critical">La cancellature sono ribatite con il lapis - E</note>
                            <!--  <mod change="#fase-A">
@@ -647,13 +648,13 @@
                     <div type="page" xml:id="Copertina_interno">
                         
                         <pb n="interno_Copertina" facs="Cp_v.jpg" change="#strato-M"/>
-                       <!-- Questo blocco (dedica dell'autore sull'interno di copertina) dovrebbe essere una nota d'autore (resp="#TUS"), ma non e' chiaro come codificarla/renderla: e' l'unico contenuto della pagina e una <note> qui non verrebbe resa da EVT. Lasciato come testo. -->
-                       <p rend="indent" change="#strato-M">
+                       <!-- Esergo d'autore (strato-M) sull'interno di copertina, doppia codifica: qui, nella sua posizione sulla carta, e' reso solo in diplomatica/changes (soloDiplomatica); nella vista critica compare come nota d'autore agganciata al titolo "Autos" della copertina esterna (#esergo_nota). Per lo stesso motivo la pagina e' esclusa dall'ordine di lettura critico (<join>). -->
+                       <p xml:id="esergo_testo" rend="indent soloDiplomatica" change="#strato-M" corresp="#esergo_nota">
                                 <lb n="1"/>Queste pagine ingenue conten<hi rend="soloDiplomatica">-</hi><lb n="2" rend="soloDiplomatica"/>gono profonde verità. Dopo
                                 <lb n="3"/>quasi vent’anni, rileggendole,
                                 <lb n="4"/>riconosco me stesso d’allora,
                                 <lb n="5"/>quasi eguale a quello d’oggi.</p>
-                        <p rend="indent" change="#strato-M"><lb n="6"/><mod change="#strato-M">Qua<subst><del rend="overwritten">nt'</del><add place="superimposed">le</add>
+                        <p rend="indent soloDiplomatica" change="#strato-M"><lb n="6"/><mod change="#strato-M">Qua<subst><del rend="overwritten">nt'</del><add place="superimposed">le</add>
                                     </subst>
                                 </mod> insegnamento<lb n="7"/>e quale merito me ne viene!
                                 <lb n="8"/>S’io mi fossi corretto dai vizî
